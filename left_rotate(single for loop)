@@ -10,7 +10,7 @@ public class left_rotate {
 	int d = sc.nextInt();
 
 	for(int i =0;i<n;i++) {
-		arr[(i+d+1)%n]=sc.nextInt();
+		arr[(i+(n-d))%n]=sc.nextInt();
 		
 	}
 	
